@@ -2,19 +2,17 @@
 
 [▶ Play trailer](https://youtu.be/MI2U9MWhhKw)
 
-# TMenuKit guide · 0.30.41
+# TMenuKit guide
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. TMenuKit is independent of CurseForge and Overwolf. Fan designs are unofficial.
 
 [Open the gallery](gallery/Gallery.md) · [Watch the tutorial](https://youtu.be/AQkgsMNCnY8) · [Read the notices](LICENSES.md)
 
-Install one client JAR matching your exact Minecraft version and loader in the profile’s mods folder. Minecraft 26.4.1 supports Forge, NeoForge, Fabric and Quilt. Fabric and Quilt share the same 26.4.1 file. Older versions have a different selection. No server install is needed.
-
-[Match your loader and version](VERSIONS.md)
+Place the client JAR in the Minecraft profile’s **mods** folder and open the game.
 
 New profiles open the **Minecraft** fan layout with floating islands, drifting clouds and a visible **F6** hint. Press **F6** to edit the menu. Changes save automatically. To follow the lakeside tutorial, choose **Your Modpack** in saved overlays. Updates keep your existing layout and hint preference.
 
-The tutorial was recorded in 0.30.27. Some previews show sample controls because live data requires a world, server or signed-in account.
+Some previews show sample controls because live data requires a world, server or signed-in account.
 
 ## Style one button
 
