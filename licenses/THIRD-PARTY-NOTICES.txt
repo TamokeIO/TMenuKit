@@ -1,0 +1,13 @@
+TMenuKit by Tamoke. All Rights Reserved for original contributions only. See LICENSE.txt.
+Third-party rights and permissions remain in force.
+All 42 bundled font files retain the rights of their respective authors under the SIL Open Font License 1.1. See the original copyright notices and licenses in assets/tmenukit/fonts. FONT-SOURCES.csv identifies the upstream files and SHA-256 hashes.
+MP3 decoding uses minimp3-java 0.1.0 by the minimp3-java contributors, a Java port of minimp3 by lieff. Both are dedicated under CC0 1.0 Universal. See minimp3-java-NOTICE.txt and CC0-1.0.txt.
+This distribution includes no songs or web browser. Website links open in the system browser after Minecraft asks for confirmation. Users are responsible for rights to imported and shared media.
+Minecraft is a trademark of the Microsoft group of companies. The CurseForge service and marks belong to their respective owners. No endorsement is claimed.
+The Minecraft and CurseForge fan designs are unofficial. No permission from or endorsement by any brand owner is implied.
+PVP, Survival and Hacker use original procedural scenery and character drawings in FanArt.java.
+Their typefaces are Bungee, Rajdhani, Black Ops One, Figtree, Orbitron and Exo 2.
+These fonts are covered by their respective SIL OFL 1.1 notices in assets/tmenukit/fonts.
+Unofficial Minecraft mod. Not approved by or associated with Mojang or Microsoft.
+
+Local MP4 decoding uses parts of JCodec 0.2.5, Copyright 2008-2019 JCodecProject, under the FreeBSD license. See JCodec-LICENSE.txt. Source packages are relocated, decoding uses one worker and local argument checks replace the upstream utility. No FFmpeg binary is shipped.

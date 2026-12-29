@@ -1,0 +1,12 @@
+minimp3-java 0.1.0 · CC0 1.0 Universal
+
+The minimp3-java contributors ported lieff's minimp3 decoder to Java. Both projects use CC0 1.0. Their dedications and the fallback license apply to the decoder independently of the terms for TMenuKit. See CC0-1.0.txt.
+
+TMenuKit builds the Java decoder from source. Only its package name was changed, from com.radiomod.mp3 to dev.tamoke.tmenukit.mp3, to avoid collisions with other mods. The input stream, tag processing, loop handling and menu playback are TMenuKit code.
+
+Upstream package on Maven Central
+io.github.akivanno:minimp3-java:0.1.0
+Original source archive SHA-256
+4B21703DE687B8A103343F93D053BF4B524234AC699198515779F9B17641ACC7
+
+The port identifies minimp3.h revision 142823796ab8efa55e1bf11406028f3be77ecceb as its source. The software is provided without warranty. No rights in any music or recordings are granted.

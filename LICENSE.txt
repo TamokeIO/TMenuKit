@@ -1,0 +1,15 @@
+TMenuKit by Tamoke
+Project license — All Rights Reserved for original contributions only
+Copyright © Tamoke for original protectable contributions.
+
+This notice applies only to original TMenuKit material to the extent rights are held by Tamoke. It does not claim ownership of third-party works, trademarks, game content or user imports. Statutory rights, third-party licenses and permissions under applicable platform terms remain unaffected.
+
+The user may install and run this mod and modify it for their own use. Modification for the user's own use and reverse engineering for debugging such modifications are expressly permitted.
+
+MP3 decoder — minimp3-java 0.1.0 by the minimp3-java contributors, based on minimp3 by lieff. CC0 1.0 Universal. See CC0-1.0.txt and minimp3-java-NOTICE.txt.
+Font software © its respective authors. SIL Open Font License 1.1. See assets/tmenukit/fonts for each copyright notice and full license.
+See THIRD-PARTY-NOTICES.txt for the license index. FONT-SOURCES.csv lists the sources of all bundled fonts.
+
+Unofficial Minecraft mod. Not approved by or associated with Mojang or Microsoft. No affiliation with or endorsement by CurseForge or Overwolf is claimed.
+
+Local MP4 decoding uses parts of JCodec 0.2.5, Copyright 2008-2019 JCodecProject, under the FreeBSD license. See JCodec-LICENSE.txt. Source packages are relocated, decoding uses one worker and local argument checks replace the upstream utility. No FFmpeg binary is shipped.
